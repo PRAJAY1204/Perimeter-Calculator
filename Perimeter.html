@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var choice = prompt("Welcome to the perimeter calculator\nChoice the shape\n1.Perimeter of the square\n2.Perimeter of the rectangle\n3.Perimeter of the triangle")
+        if (choice == '1'){
+            var l = prompt("Enter the length")
+            var result = Number(l)*4
+            alert("The Perimeter is " + result)
+        }
+        if (choice == '2'){
+            var l = prompt("Enter the breadth")
+            var w = prompt("Enter the width")
+            var result = 2*Number(l)+Number(w)
+            alert("The perimeter is " + result)
+        }
+        if (choice == '3'){
+            var a = prompt("Enter the first Number")
+            var b = prompt("Enter the Second Number")
+            var c = prompt("Enter the third Number")
+            var result = Number(a)+Number(b)+Number(c)
+            alert ("The perimeter is " + result)
+        }
+    </script>
+</body>
+</html>
